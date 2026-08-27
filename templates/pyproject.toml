@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "{{PROJECT_NAME}}"
+version = "1.0.0"
+description = "My awesome CLI tool"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = []
+
+[project.scripts]
+{{PROJECT_NAME}} = "{{PROJECT_NAME}}.main:main"
+
+[tool.setuptools]
+include-package-data = true
+

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inchpy"
+version = "1.0.0"
+description = "Generate starter CLI projects"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+
+authors = [
+    { name = "Lilli" }
+]
+
+dependencies = [
+    "pyfiglet>=1.0.0",
+    "rich>=13.0.0"
+]
+
+[project.scripts]
+inchpy = "inchpy.main:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["inchpy*"]
+
+[tool.setuptools.package-data]
+inchpy = ["templates/**/*"]
