@@ -80,8 +80,8 @@ def main():
     if args.command == "new":
         create_project(args.project_name)
     else:
-        console.print(f"Error: unknown command '{args.command}'", style="bold red")
-        console.print("Type: inchpy new <project_name>", style="yellow") 
+        console.print(f"Error: unknown command '{args.command}'", style="red")
+        console.print("Type: inchpy new <project_name>", style="bold yellow") 
 
 
 if __name__ == "__main__":

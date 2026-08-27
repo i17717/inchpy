@@ -3,26 +3,37 @@ import argparse
 # from rich.console import Console
 
 # console = Console()
+MARKER = Path.home() / ".{{PROJECT_NAME}}"
 
+def show_welcome():
+    if MARKER.exists():
+        return
 
-def main():
     """
     f = Figlet(font="slant")
     console.print(f.renderText("{{PROJECT_NAME}}"), style="yellow")
     """
+
+    print("Welcome to {{PROJECT_NAME}}")
+    MARKER.touch()
+
+
+def main():
+    show_welcome()
 
     parser = argparse.ArgumentParser(
         prog="{{PROJECT_NAME}}",
         description="CLI tool"
     )
 
-    parser.add_argument("command", choices=["new"])
-    parser.add_argument("name")
+    parser.add_argument("command")
 
     args = parser.parse_args()
 
     if args.command == "new":
-        print(f"Starting new {args.name}")
+        print("Starting new project")
+    else:
+        print(f"Error: unknown command '{args.command}'")
 
 
 

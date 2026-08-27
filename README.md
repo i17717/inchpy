@@ -16,7 +16,7 @@ Before getting started, make sure you have:
 Clone the repository and install InchPy in editable mode:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/i17717/inchpy.git
 cd inchpy
 python -m pip install -e .
 ```

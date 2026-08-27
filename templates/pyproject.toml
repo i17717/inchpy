@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "{{PROJECT_NAME}}"
 version = "1.0.0"
-description = "My awesome CLI tool"
+description = "My CLI tool"
 readme = "README.md"
 requires-python = ">=3.10"
 
