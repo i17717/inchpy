@@ -1,23 +1,34 @@
-# 0️⃣ Rei - CLI Tool
+# 🐍 InchPy
 
-A simple project generator for CLI projects in python 🐍
+InchPy is a lightweight CLI tool that helps you generate a new Python command-line applications in seconds.
 
-## Prerequisites
+The name InchPy is pronounced like "initial Python" 😉
 
-python3+, pip, git
+## What You'll Need
 
-## Installation
+Before getting started, make sure you have:
+- Python 3.10 or newer
+- pip
+- git
+
+## Get Started
+
+Clone the repository and install InchPy in editable mode:
 
 ```bash
-pip install rei
+git clone <your-repo-url>
+cd inchpy
+python -m pip install -e .
 ```
 
-## To get started
+## Create Your First Project
 
-In your terminal just type:
+Creating a new project is as simple as running:
 
 ```bash
-rei create {project_name}
+inchpy new my-project
 ```
 
+That's it! 🎉
 
+A new folder named `my-project` will be created with a starter template, so you can start building your CLI application right away.
