@@ -1,6 +1,6 @@
 # 🐍 InchPy
 
-InchPy is a lightweight CLI tool that helps you generate a new Python command-line applications in seconds.
+InchPy is a lightweight CLI tool that helps you generate a new Python command-line apps in seconds.
 
 The name InchPy is pronounced like "initial Python" 😉
 

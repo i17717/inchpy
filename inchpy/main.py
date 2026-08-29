@@ -27,7 +27,7 @@ def show_welcome():
     MARKER.touch()
 
 
-def replace_placeholders(project_path: Path, project_name: str):
+def replace_placeholders(project_path, project_name):
     # Replace {{PROJECT_NAME}} in all files.
     for file in project_path.rglob("*"):
         if not file.is_file():
