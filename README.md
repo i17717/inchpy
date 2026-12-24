@@ -7,7 +7,7 @@ The name InchPy is pronounced like "initial Python" 😉
 ## What You'll Need
 
 Before getting started, make sure you have:
-- Python 3.10 or newer
+- Python 3.11 or newer
 - pip
 - git
 

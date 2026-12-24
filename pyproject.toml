@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Generate starter CLI projects"
 readme = "README.md"
 license = {file = "LICENSE"}
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 
 authors = [
     { name = "Lilli" }
@@ -19,6 +19,11 @@ dependencies = [
     "rich>=13.0.0"
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2",
+    "ruff>=0.17"
+]
 [project.scripts]
 inchpy = "inchpy.main:main"
 
