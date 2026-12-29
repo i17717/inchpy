@@ -1,7 +1,8 @@
-import shutil
 import argparse
+import shutil
 import subprocess
 from pathlib import Path
+
 from pyfiglet import Figlet
 from rich.console import Console
 
@@ -34,10 +35,7 @@ def replace_placeholders(project_path, project_name):
             continue
         try:
             content = file.read_text(encoding="utf-8")
-            content = content.replace(
-                "{{PROJECT_NAME}}",
-                project_name
-            )
+            content = content.replace("{{PROJECT_NAME}}", project_name)
             file.write_text(content, encoding="utf-8")
         except Exception:
             pass
@@ -55,13 +53,13 @@ def create_project(project_name):
     replace_placeholders(project_dir, project_name)
 
     subprocess.run(
-    ["git", "init"],
-    cwd=project_dir,
-    check=True,
-    stdout=subprocess.DEVNULL,
-    stderr=subprocess.DEVNULL
+        ["git", "init"],
+        cwd=project_dir,
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
     )
-   
+
     console.print(f"'{project_name}' created successfully", style="bold green")
 
 
@@ -69,8 +67,7 @@ def main():
     show_welcome()
 
     parser = argparse.ArgumentParser(
-        prog="inchpy",
-        description="Generate starter CLI projects"
+        prog="inchpy", description="Generate starter CLI projects"
     )
     parser.add_argument("command")
     parser.add_argument("project_name")
@@ -81,7 +78,7 @@ def main():
         create_project(args.project_name)
     else:
         console.print(f"Error: unknown command '{args.command}'", style="red")
-        console.print("Type: inchpy new <project_name>", style="bold yellow") 
+        console.print("Type: inchpy new <project_name>", style="bold yellow")
 
 
 if __name__ == "__main__":
