@@ -39,5 +39,5 @@ inchpy = ["templates/**/*"]
 
 [tool.ruff]
 extend-exclude = [
-    "templates/**",
+    "templates",
 ]
