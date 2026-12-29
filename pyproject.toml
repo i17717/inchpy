@@ -36,3 +36,8 @@ include = ["inchpy*"]
 
 [tool.setuptools.package-data]
 inchpy = ["templates/**/*"]
+
+[tool.ruff]
+extend-exclude = [
+    "templates/**",
+]
