@@ -37,8 +37,10 @@ def replace_placeholders(project_path, project_name):
             content = file.read_text(encoding="utf-8")
             content = content.replace("{{PROJECT_NAME}}", project_name)
             file.write_text(content, encoding="utf-8")
-        except Exception:
-            pass
+        except (OSError, UnicodeDecodeError) as error:
+            console.print(
+                f"Warning: Could not process '{file}': {error}", style="yellow"
+            )
 
 
 def create_project(project_name):
